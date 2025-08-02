@@ -1,0 +1,6 @@
+.env
+tinyllama-lora/
+faiss_kt_faq/
+kt_faq_sample.txt
+__pycache__/
+.DS_Store
